@@ -83,3 +83,19 @@
   text-overflow: ellipsis;
   font-size: 14px;
 }
+
+.custom-hint-label {
+  position: absolute;
+  z-index: 2147483647; /* Maximum possible z-index */
+  background: #ffcc00;
+  color: #000;
+  font-family: 'Inter', monospace;
+  font-weight: bold;
+  font-size: 12px;
+  padding: 2px 4px;
+  border-radius: 3px;
+  border: 1px solid #000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  text-transform: uppercase;
+  line-height: 1;
+}
