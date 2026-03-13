@@ -1,0 +1,18 @@
+# OS Metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Extension Packaging
+*.zip
+*.xpi
+
+# Node (in case you add build tools later)
+node_modules/
+npm-debug.log*

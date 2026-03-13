@@ -1,0 +1,30 @@
+body {
+  width: 400px;
+  background: #1e1e1e;
+  color: #ccc;
+  font-family: sans-serif;
+  padding: 10px;
+  margin: 0;
+  overflow: hidden;
+}
+#search {
+  width: 100%;
+  background: #3c3c3c;
+  border: 1px solid #007acc;
+  color: white;
+  padding: 8px;
+  box-sizing: border-box;
+  outline: none;
+}
+.result {
+  padding: 8px;
+  cursor: pointer;
+  border-bottom: 1px solid #333;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.result.selected {
+  background: #094771;
+  color: white;
+}
