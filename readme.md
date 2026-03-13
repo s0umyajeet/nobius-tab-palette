@@ -2,6 +2,9 @@
 
 A lightweight, keyboard-driven Command Palette for Firefox, inspired by the VS Code Ctrl + P experience. Switch between dozens of tabs instantly without touching your mouse.
 
+![screenshot example](assets/image.png)
+
+
 ## Features
 
     ⚡ Instant Navigation: Press Alt + Shift + P to open the palette from any webpage.
