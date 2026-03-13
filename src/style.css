@@ -1,30 +1,85 @@
-body {
-  width: 400px;
-  background: #1e1e1e;
-  color: #ccc;
-  font-family: sans-serif;
-  padding: 10px;
-  margin: 0;
-  overflow: hidden;
+/* The full-screen background overlay */
+.tab-palette-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.3); /* Slightly lighter overlay */
+  backdrop-filter: blur(8px); /* Reduced from 16px for a cleaner look */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Changed to start so we can add a top margin */
+  padding-top: 15vh; /* Positions it in the upper-middle of the screen */
+  z-index: 99999999;
 }
-#search {
-  width: 100%;
-  background: #3c3c3c;
-  border: 1px solid #007acc;
+
+/* The palette modal box */
+#tab-palette-root {
+  width: 600px;
+  max-height: 500px; /* Increased height slightly */
+  background: rgba(30, 30, 30, 0.9); 
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.6);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: #e0e0e0;
+}
+
+#tab-palette-input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   color: white;
-  padding: 8px;
-  box-sizing: border-box;
+  padding: 18px;
+  font-size: 18px;
   outline: none;
 }
-.result {
-  padding: 8px;
+
+/* Fix for the clipping issue */
+#tab-palette-results {
+  overflow-y: auto;
+  padding-bottom: 8px; /* Extra space so the last item isn't hugged by the border */
+}
+
+/* Modern scrollbar for the results list */
+#tab-palette-results::-webkit-scrollbar {
+  width: 8px;
+}
+#tab-palette-results::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.tab-item {
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
   cursor: pointer;
-  border-bottom: 1px solid #333;
+  margin: 2px 8px; /* Added margins to make the 'selection' look like a pill */
+  border-radius: 6px;
+  transition: background 0.1s;
+}
+
+.tab-item.selected {
+  background: rgba(0, 122, 204, 0.8);
+  color: white;
+}
+
+.tab-item img {
+  width: 18px;
+  height: 18px;
+  margin-right: 14px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.tab-name {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-}
-.result.selected {
-  background: #094771;
-  color: white;
+  font-size: 14px;
 }
